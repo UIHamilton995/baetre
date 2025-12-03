@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Baetre",
+  "version": "1.0",
+  "description": "Cleans tracking params from URLs and checks safety using Google Safe Browsing API.",
+  "icons": {
+    "128": "128.png"
+  },
+  "action": {
+    "default_icon": "128.png",
+    "default_popup": "baetre.html"
+  }
+}
